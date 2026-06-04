@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <!-- Background: near-black instrument panel -->
+  <rect width="1600" height="1200" fill="#0B0D0F"/>
+  
+  <!-- Subtle grid pattern - technical substrate -->
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#14171A" stroke-width="1"/>
+    </pattern>
+    
+    <!-- Glow for the mint accent -->
+    <filter id="mintGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1600" height="1200" fill="url(#grid)" opacity="0.3"/>
+  
+  <!-- Oversized typographic wordmark - bleeding off bottom edge -->
+  <!-- "EquityScale" constructed as bold geometric letterforms -->
+  
+  <!-- Letter E -->
+  <path d="M 120 850 L 120 1100 L 320 1100 L 320 1050 L 180 1050 L 180 990 L 300 990 L 300 940 L 180 940 L 180 900 L 320 900 L 320 850 Z" fill="#EDEFF1"/>
+  
+  <!-- Letter q -->
+  <path d="M 360 920 Q 360 880 390 865 Q 420 850 460 850 Q 500 850 530 865 Q 560 880 560 920 L 560 1120 L 510 1120 L 510 1090 Q 490 1105 460 1105 Q 420 1105 390 1090 Q 360 1075 360 1035 L 360 920 M 410 925 L 410 1030 Q 410 1045 425 1052 Q 440 1060 460 1060 Q 480 1060 495 1052 Q 510 1045 510 1030 L 510 925 Q 510 910 495 902 Q 480 895 460 895 Q 440 895 425 902 Q 410 910 410 925 Z" fill="#EDEFF1"/>
+  
+  <!-- Letter u -->
+  <path d="M 600 850 L 600 1000 Q 600 1035 620 1050 Q 640 1065 680 1065 Q 720 1065 740 1050 Q 760 1035 760 1000 L 760 850 L 810 850 L 810 1005 Q 810 1055 780 1080 Q 750 1105 680 1105 Q 610 1105 580 1080 Q 550 1055 550 1005 L 550 850 Z" fill="#EDEFF1"/>
+  
+  <!-- Letter i -->
+  <rect x="850" y="850" width="50" height="255" fill="#EDEFF1"/>
+  <rect x="850" y="800" width="50" height="35" fill="#EDEFF1"/>
+  
+  <!-- Letter t -->
+  <path d="M 940 820 L 940 850 L 1000 850 L 1000 895 L 940 895 L 940 1040 Q 940 1055 950 1062 Q 960 1070 980 1070 L 1000 1070 L 1000 1105 L 975 1105 Q 930 1105 915 1085 Q 900 1065 900 1030 L 900 895 L 860 895 L 860 850 L 900 850 L 900 820 Z" fill="#EDEFF1"/>
+  
+  <!-- Letter y -->
+  <path d="M 1040 850 L 1090 850 L 1150 1020 L 1210 850 L 1260 850 L 1165 1105 Q 1150 1145 1130 1165 Q 1110 1185 1075 1185 L 1040 1185 L 1040 1145 L 1070 1145 Q 1090 1145 1100 1135 Q 1110 1125 1118 1100 Z" fill="#EDEFF1"/>
+  
+  <!-- Letter S -->
+  <path d="M 1300 900 Q 1300 870 1325 857 Q 1350 845 1390 845 Q 1435 845 1460 860 Q 1485 875 1485 905 Q 1485 930 1465 943 Q 1445 956 1400 965 L 1370 972 Q 1320 983 1295 1003 Q 1270 1023 1270 1060 Q 1270 1095 1300 1118 Q 1330 1140 1385 1140 Q 1440 1140 1470 1118 Q 1500 1096 1500 1055 L 1450 1055 Q 1450 1075 1435 1087 Q 1420 1098 1390 1098 Q 1360 1098 1340 1087 Q 1320 1076 1320 1055 Q 1320 1035 1335 1024 Q 1350 1013 1390 1005 L 1420 998 Q 1475 986 1503 965 Q 1530 944 1530 908 Q 1530 870 1498 845 Q 1466 820 1395 820 Q 1325 820 1290 845 Q 1255 870 1255 910 Z" fill="#EDEFF1"/>
+  
+  <!-- Letter c -->
+  <path d="M 1570 920 Q 1570 880 1600 865 Q 1630 850 1670 850 Q 1720 850 1750 870 L 1750 920 Q 1725 900 1680 900 Q 1650 900 1632 915 Q 1615 930 1615 960 L 1615 995 Q 1615 1025 1632 1040 Q 1650 1055 1680 1055 Q 1725 1055 1750 1035 L 1750 1085 Q 1720 1105 1670 1105 Q 1630 1105 1600 1090 Q 1570 1075 1570 1035 Z" fill="#EDEFF1"/>
+  
+  <!-- Mint underscore beneath "Scale" - signature accent -->
+  <rect x="1300" y="1150" width="320" height="6" fill="#7DDFA6" filter="url(#mintGlow)"/>
+  
+  <!-- Abstract data visualization - echoing the distribution bar signature -->
+  <!-- Horizontal stratified bars at top representing equity segments -->
+  
+  <!-- Top bar cluster - mint dominant (founders) -->
+  <rect x="100" y="120" width="720" height="8" fill="#7DDFA6" opacity="0.9"/>
+  <rect x="100" y="135" width="720" height="3" fill="#7DDFA6" opacity="0.5"/>
+  
+  <!-- Middle bar - indigo (investors) -->
+  <rect x="830" y="120" width="420" height="8" fill="#5B6CFF" opacity="0.8"/>
+  <rect x="830" y="135" width="420" height="3" fill="#5B6CFF" opacity="0.4"/>
+  
+  <!-- Small bar - muted (ESOP) -->
+  <rect x="1260" y="120" width="240" height="8" fill="#EDEFF1" opacity="0.3"/>
+  <rect x="1260" y="135" width="240" height="3" fill="#EDEFF1" opacity="0.15"/>
+  
+  <!-- Vertical hairline rules - ledger aesthetic -->
+  <line x1="400" y1="200" x2="400" y2="700" stroke="#14171A" stroke-width="1"/>
+  <line x1="800" y1="200" x2="800" y2="700" stroke="#14171A" stroke-width="1"/>
+  <line x1="1200" y1="200" x2="1200" y2="700" stroke="#14171A" stroke-width="1"/>
+  
+  <!-- Numeric fragments - ticking digits atmosphere -->
+  <g opacity="0.15" fill="#EDEFF1" font-family="monospace" font-size="18">
+    <text x="150" y="280">67.3</text>
+    <text x="450" y="340">24.8</text>
+    <text x="850" y="420">7.9</text>
+    <text x="1250" y="380">100.0</text>
+    <text x="320" y="520">3.5M</text>
+    <text x="950" y="580">1.2M</text>
+    <text x="1350" y="640">15.0</text>
+  </g>
+  
+  <!-- Percentage markers - subtle instrument readings -->
+  <g opacity="0.2" fill="#7DDFA6">
+    <circle cx="280" cy="320" r="3"/>
+    <circle cx="680" cy="460" r="3"/>
+    <circle cx="1080" cy="560" r="3"/>
+  </g>
+  
+  <!-- Lower right technical annotation - status line aesthetic -->
+  <g opacity="0.25" fill="#EDEFF1" font-family="monospace" font-size="14">
+    <text x="1350" y="750" text-anchor="end">v1.0</text>
+    <text x="1480" y="750" text-anchor="end">2024</text>
+  </g>
+  
+  <!-- Subtle gradient overlay for depth at bottom -->
+  <defs>
+    <linearGradient id="bottomFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B0D0F;stop-opacity:0"/>
+      <stop offset="100%" style="stop-color:#0B0D0F;stop-opacity:0.6"/>
+    </linearGradient>
+  </defs>
+  <rect y="1000" width="1600" height="200" fill="url(#bottomFade)"/>
+  
+  <!-- Fine hairline at very bottom - terminal edge -->
+  <line x1="0" y1="1195" x2="1600" y2="1195" stroke="#7DDFA6" stroke-width="1" opacity="0.3"/>
+</svg>

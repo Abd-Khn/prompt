@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <!-- Deep technical-dark background -->
+  <rect width="1600" height="1200" fill="#0B0D0F"/>
+  
+  <!-- Oversized quotation mark bleeding off left edge - structural element -->
+  <path d="M -40 280 Q -40 200 20 160 Q 80 120 140 120 Q 200 120 240 160 Q 280 200 280 260 Q 280 320 240 380 L 160 520 L 80 480 L 140 360 Q 80 340 50 300 Q -40 240 -40 280 Z" fill="#14171A" opacity="0.4"/>
+  <path d="M 100 280 Q 100 200 160 160 Q 220 120 280 120 Q 340 120 380 160 Q 420 200 420 260 Q 420 320 380 380 L 300 520 L 220 480 L 280 360 Q 220 340 190 300 Q 100 240 100 280 Z" fill="#14171A" opacity="0.3"/>
+  
+  <!-- Central pull-quote region - abstracted as layered planes -->
+  <rect x="280" y="220" width="1040" height="400" fill="#14171A" opacity="0.15"/>
+  <rect x="300" y="240" width="1000" height="360" fill="#0B0D0F" opacity="0.6"/>
+  
+  <!-- Typographic rhythm bars suggesting lines of large text -->
+  <rect x="340" y="280" width="920" height="3" fill="#EDEFF1" opacity="0.25"/>
+  <rect x="340" y="320" width="880" height="3" fill="#EDEFF1" opacity="0.22"/>
+  <rect x="340" y="360" width="840" height="3" fill="#EDEFF1" opacity="0.28"/>
+  <rect x="340" y="400" width="760" height="3" fill="#EDEFF1" opacity="0.20"/>
+  <rect x="340" y="440" width="900" height="3" fill="#EDEFF1" opacity="0.26"/>
+  <rect x="340" y="480" width="820" height="3" fill="#EDEFF1" opacity="0.23"/>
+  <rect x="340" y="520" width="680" height="3" fill="#EDEFF1" opacity="0.19"/>
+  
+  <!-- Emphasized line - the key testimonial phrase -->
+  <rect x="340" y="400" width="760" height="4" fill="#7DDFA6" opacity="0.35"/>
+  
+  <!-- Social proof badge row - abstracted as instrument panels -->
+  <g transform="translate(280, 720)">
+    <!-- Badge 1: Checkmark tick in mint -->
+    <rect x="0" y="0" width="220" height="140" fill="#14171A" opacity="0.3" rx="2"/>
+    <circle cx="40" cy="50" r="20" fill="none" stroke="#7DDFA6" stroke-width="2" opacity="0.6"/>
+    <path d="M 30 50 L 37 58 L 52 42" fill="none" stroke="#7DDFA6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <rect x="20" y="90" width="80" height="2" fill="#EDEFF1" opacity="0.15"/>
+    <rect x="20" y="105" width="120" height="2" fill="#EDEFF1" opacity="0.12"/>
+    <rect x="20" y="120" width="95" height="2" fill="#EDEFF1" opacity="0.10"/>
+  </g>
+  
+  <g transform="translate(530, 720)">
+    <!-- Badge 2: Checkmark tick in mint -->
+    <rect x="0" y="0" width="220" height="140" fill="#14171A" opacity="0.3" rx="2"/>
+    <circle cx="40" cy="50" r="20" fill="none" stroke="#7DDFA6" stroke-width="2" opacity="0.6"/>
+    <path d="M 30 50 L 37 58 L 52 42" fill="none" stroke="#7DDFA6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <rect x="20" y="90" width="100" height="2" fill="#EDEFF1" opacity="0.15"/>
+    <rect x="20" y="105" width="110" height="2" fill="#EDEFF1" opacity="0.12"/>
+    <rect x="20" y="120" width="85" height="2" fill="#EDEFF1" opacity="0.10"/>
+  </g>
+  
+  <g transform="translate(780, 720)">
+    <!-- Badge 3: Checkmark tick in mint -->
+    <rect x="0" y="0" width="220" height="140" fill="#14171A" opacity="0.3" rx="2"/>
+    <circle cx="40" cy="50" r="20" fill="none" stroke="#7DDFA6" stroke-width="2" opacity="0.6"/>
+    <path d="M 30 50 L 37 58 L 52 42" fill="none" stroke="#7DDFA6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <rect x="20" y="90" width="90" height="2" fill="#EDEFF1" opacity="0.15"/>
+    <rect x="20" y="105" width="105" height="2" fill="#EDEFF1" opacity="0.12"/>
+    <rect x="20" y="120" width="100" height="2" fill="#EDEFF1" opacity="0.10"/>
+  </g>
+  
+  <g transform="translate(1030, 720)">
+    <!-- Badge 4: Checkmark tick in mint -->
+    <rect x="0" y="0" width="220" height="140" fill="#14171A" opacity="0.3" rx="2"/>
+    <circle cx="40" cy="50" r="20" fill="none" stroke="#7DDFA6" stroke-width="2" opacity="0.6"/>
+    <path d="M 30 50 L 37 58 L 52 42" fill="none" stroke="#7DDFA6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <rect x="20" y="90" width="105" height="2" fill="#EDEFF1" opacity="0.15"/>
+    <rect x="20" y="105" width="90" height="2" fill="#EDEFF1" opacity="0.12"/>
+    <rect x="20" y="120" width="115" height="2" fill="#EDEFF1" opacity="0.10"/>
+  </g>
+  
+  <!-- Mono attribution line - abstracted -->
+  <g transform="translate(340, 920)">
+    <rect x="0" y="0" width="12" height="12" fill="#EDEFF1" opacity="0.20"/>
+    <rect x="24" y="3" width="180" height="2" fill="#EDEFF1" opacity="0.35"/>
+    <rect x="24" y="9" width="140" height="1.5" fill="#EDEFF1" opacity="0.25"/>
+    <!-- Em dash separator -->
+    <rect x="220" y="5" width="16" height="1.5" fill="#EDEFF1" opacity="0.20"/>
+    <!-- Role/company in caps -->
+    <rect x="250" y="3" width="200" height="2" fill="#EDEFF1" opacity="0.28"/>
+    <rect x="250" y="9" width="160" height="1.5" fill="#EDEFF1" opacity="0.18"/>
+  </g>
+  
+  <!-- Subtle hairline grid establishing ledger precision -->
+  <line x1="280" y1="200" x2="280" y2="940" stroke="#EDEFF1" stroke-width="0.5" opacity="0.08"/>
+  <line x1="1320" y1="200" x2="1320" y2="940" stroke="#EDEFF1" stroke-width="0.5" opacity="0.08"/>
+  <line x1="200" y1="680" x2="1400" y2="680" stroke="#EDEFF1" stroke-width="0.5" opacity="0.06"/>
+  
+  <!-- Subtle gradient vignette for depth -->
+  <defs>
+    <radialGradient id="vignette" cx="50%" cy="40%">
+      <stop offset="0%" stop-color="#0B0D0F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#vignette)"/>
+  
+  <!-- Faint equity-bar echo in upper corner - tying back to signature moment -->
+  <g transform="translate(1100, 80)" opacity="0.15">
+    <rect x="0" y="0" width="400" height="8" fill="#14171A"/>
+    <rect x="0" y="0" width="220" height="8" fill="#7DDFA6" opacity="0.5"/>
+    <rect x="220" y="0" width="120" height="8" fill="#5B6CFF" opacity="0.4"/>
+    <rect x="340" y="0" width="60" height="8" fill="#EDEFF1" opacity="0.3"/>
+  </g>
+</svg>

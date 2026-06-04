@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Premium baseline. These defaults survive whatever the generated site layers on top and
+ * are the quiet typographic details that separate studio work from AI slop. The builder
+ * adds the palette/fonts via tailwind.config.js; this file keeps the craft constants.
+ */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "kern", "liga", "calt";
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-synthesis-weight: none;
+    font-family: theme('fontFamily.body');
+    color: theme('colors.text');
+    background-color: theme('colors.bg');
+  }
+
+  /* Headlines: balanced wrapping + tight tracking read as designed, not default. */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  /* Body copy: avoid orphans/rivers. */
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Media never overflows its container. */
+  img, video, svg, canvas {
+    max-width: 100%;
+    height: auto;
+  }
+  img, video {
+    display: block;
+  }
+
+  /* Accent selection */
+  ::selection {
+    background-color: #7DDFA6;
+    color: #0B0D0F;
+  }
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(127, 127, 127, 0.4);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  /* Honor reduced-motion globally, regardless of how the site animates. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Tabular figures for stats, prices, counters, tickers. */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
